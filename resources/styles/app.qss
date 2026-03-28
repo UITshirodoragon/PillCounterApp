@@ -1,0 +1,41 @@
+/* Global font scaling for 7" 1024x600 */
+* {
+  font-family: "DejaVu Sans";
+  font-size: 14px;
+}
+
+QPushButton {
+  padding: 10px 14px;
+  font-size: 16px;
+}
+
+QLineEdit, QTextEdit, QPlainTextEdit, QComboBox, QSpinBox, QDoubleSpinBox {
+  padding: 8px;
+  font-size: 16px;
+}
+
+QLabel#TitleLabel {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+QLabel#StatusBadge {
+  font-size: 14px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #444;
+}
+
+QLabel#PreviewLabel {
+  background: #111;
+  border: 2px solid #333;
+}
+
+QTabWidget::pane {
+  border: 1px solid #333;
+}
+
+QHeaderView::section {
+  padding: 6px;
+  font-size: 14px;
+}
